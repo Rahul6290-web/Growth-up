@@ -1,0 +1,8 @@
+{
+  "name": "Growth Up - EdTech Platform",
+  "description": "A comprehensive digital education platform featuring LMS, interactive courses, and AI-powered creative tools for students and teachers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
